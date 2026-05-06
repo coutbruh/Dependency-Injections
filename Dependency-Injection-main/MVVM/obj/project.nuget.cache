@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "K1FwNAhMrxM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\KL\\Desktop\\Dependency-Injection-main\\MVVM\\MVVM.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\KL\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0-preview.3.26207.106\\microsoft.extensions.dependencyinjection.11.0.0-preview.3.26207.106.nupkg.sha512",
+    "C:\\Users\\KL\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\11.0.0-preview.3.26207.106\\microsoft.extensions.dependencyinjection.abstractions.11.0.0-preview.3.26207.106.nupkg.sha512"
+  ],
+  "logs": []
+}
